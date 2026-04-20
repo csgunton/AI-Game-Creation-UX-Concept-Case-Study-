@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>DreamForge UX Case Study — Portfolio</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: #0b0b0b;
+    color: #eaeaea;
+    line-height: 1.6;
+}
+
+/* =========================
+   HERO
+========================= */
+header {
+    padding: 90px 20px 50px;
+    text-align: center;
+    background: radial-gradient(circle at top, #1c1c1c, #0b0b0b);
+    border-bottom: 1px solid #1f1f1f;
+}
+
+h1 {
+    font-size: 2.8rem;
+    font-weight: 700;
+    margin: 0;
+}
+
+.tagline {
+    font-size: 1.05rem;
+    opacity: 0.75;
+    margin-top: 10px;
+}
+
+/* PROFILE CARD (HIGH CONTRAST) */
+.profile-card {
+    margin: 30px auto 0;
+    max-width: 520px;
+    padding: 18px 22px;
+    background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.03));
+    border: 1px solid #2a2a2a;
+    border-radius: 14px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+.profile-name {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.profile-title {
+    font-size: 0.95rem;
+    opacity: 0.85;
+}
+
+.profile-contact {
+    font-size: 0.85rem;
+    opacity: 0.7;
+}
+
+/* =========================
+   CONTAINER
+========================= */
+.container {
+    max-width: 900px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* =========================
+   SECTION BASE
+========================= */
+.section {
+    margin: 40px 0;
+    padding: 28px;
+    border-radius: 14px;
+    border: 1px solid #232323;
+    transition: 0.25s ease;
+}
+
+/* TIER SYSTEM (KEY FIX) */
+.section.primary {
+    background: linear-gradient(135deg, #1b1b1b, #151515);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.35);
+}
+
+.section.secondary {
+    background: #141414;
+    box-shadow: 0 4px 14px rgba(0,0,0,0.25);
+    opacity: 0.98;
+}
+
+.section.tertiary {
+    background: #101010;
+    box-shadow: none;
+    opacity: 0.95;
+}
+
+/* hover depth */
+.section:hover {
+    transform: translateY(-3px);
+    border-color: #4f86ff;
+}
+
+.emoji-title {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+}
+
+h3 {
+    margin-bottom: 8px;
+    margin-top: 20px;
+    color: #76a8ff;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+code {
+    background: #222;
+    padding: 3px 6px;
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    opacity: 0.6;
+    font-size: 0.9rem;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <h1>DreamForge — AI Game Creation UX</h1>
+    <div class="tagline">One-Page Recruiter Case Study • UX / Game Systems Design</div>
+
+    <div class="profile-card">
+        <div class="profile-name">Christoper S Gunton</div>
+        <div class="profile-title">UX/UI Game Design Lead</div>
+        <div class="profile-contact">
+            csgunton@comcast.net | (C) 413-222-1970
+        </div>
+    </div>
+
+</header>
+
+<div class="container">
+
+    <!-- PRIMARY SECTION -->
+    <div class="section primary">
+        <div class="emoji-title">🎮 Role & Focus</div>
+        <p><strong>Role:</strong> UX / Game Systems Designer (AI + Interactive Experiences)</p>
+        <p><strong>Focus:</strong> AI-assisted game creation, player interaction systems, conversational UX, engagement loops</p>
+    </div>
+
+    <!-- SECONDARY SECTION -->
+    <div class="section secondary">
+        <div class="emoji-title">🧠 Overview</div>
+        <p>
+            Designed an AI-powered game creation UX where users transform ideas into playable worlds.
+            Introduced <strong>Forge</strong>, an AI companion guiding structured creative exploration.
+        </p>
+    </div>
+
+    <div class="section secondary">
+        <div class="emoji-title">⚙️ Problem</div>
+        <ul>
+            <li>High cognitive overload during system design</li>
+            <li>Lack of immediate playable feedback</li>
+            <li>Unclear creative structure vs freedom balance</li>
+            <li>Drop-off in early creation stages</li>
+        </ul>
+    </div>
+
+    <!-- PRIMARY SECTION -->
+    <div class="section primary">
+        <div class="emoji-title">💡 Design Solution</div>
+
+        <h3>Forge AI Companion</h3>
+        <ul>
+            <li>Constraint-based AI guidance system</li>
+            <li>2–3 contextual options per step</li>
+            <li>Adaptive response based on user confidence</li>
+        </ul>
+
+        <h3>Playable-First Loop</h3>
+        <p><code>Idea → AI Interpretation → Playable World → Iterate → Expand</code></p>
+
+        <h3>Progressive Disclosure</h3>
+        <ul>
+            <li>Gradual system complexity introduction</li>
+            <li>Unlockable mechanics via interaction signals</li>
+        </ul>
+    </div>
+
+    <!-- TERTIARY SECTION -->
+    <div class="section tertiary">
+        <div class="emoji-title">🔁 Iteration Insight</div>
+        <p>
+            Early users stalled due to system complexity. Introducing a playable simulation layer resolved engagement drop-off.
+        </p>
+    </div>
+
+    <!-- SECONDARY SECTION -->
+    <div class="section secondary">
+        <div class="emoji-title">🎯 Outcome</div>
+        <ul>
+            <li>Reduced cognitive overload</li>
+            <li>Improved early engagement loops</li>
+            <li>Clearer AI guidance structure</li>
+            <li>More “game-like” creation experience</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 — UX / Game Systems Design Portfolio
+</footer>
+
+</body>
+</html>
