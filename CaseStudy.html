@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DreamForge UX Case Study — Portfolio</title>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: #0f0f0f;
+            color: #eaeaea;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 80px 20px 40px;
+            text-align: center;
+            background: linear-gradient(135deg, #1a1a1a, #111);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            font-size: 1.6rem;
+            margin-top: 40px;
+            font-weight: 600;
+            color: #76a8ff;
+        }
+
+        .tagline {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .section {
+            margin: 50px 0;
+            padding: 30px;
+            background: #1a1a1a;
+            border-radius: 12px;
+            border: 1px solid #2a2a2a;
+            transition: 0.3s ease;
+        }
+
+        .section:hover {
+            border-color: #76a8ff;
+            transform: translateY(-3px);
+        }
+
+        .emoji-title {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        code {
+            background: #222;
+            padding: 3px 6px;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            opacity: 0.6;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>DreamForge — AI Game Creation UX</h1>
+    <div class="tagline">One‑Page Recruiter Case Study • UX / Game Systems Design</div>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <div class="emoji-title">🎮 <strong>Role & Focus</strong></div>
+        <p><strong>Role:</strong> UX / Game Systems Designer (AI + Interactive Experiences)</p>
+        <p><strong>Focus:</strong> AI-assisted game creation, player interaction systems, conversational UX, engagement loops</p>
+    </div>
+
+    <div class="section">
+        <div class="emoji-title">🧠 <strong>Overview</strong></div>
+        <p>
+            Designed a conceptual end-to-end UX system for an AI-powered game creation platform where users transform personal ideas into playable, evolving game worlds. The experience introduces <strong>Forge</strong>, an AI companion that guides users through structured yet flexible game creation.
+        </p>
+    </div>
+
+    <div class="section">
+        <div class="emoji-title">⚙️ <strong>Problem</strong></div>
+        <ul>
+            <li>High cognitive overload during system design</li>
+            <li>Lack of immediate playable feedback</li>
+            <li>Unclear guidance between creative freedom vs structure</li>
+            <li>Drop-off during mechanics and world-building stages</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="emoji-title">⚠️ <strong>Key Constraints</strong></div>
+        <ul>
+            <li>Unity-style modular UI requirements (lightweight, reusable components)</li>
+            <li>AI response latency required non-blocking UX patterns</li>
+            <li>Users demonstrated decision paralysis when exposed to full system complexity upfront</li>
+            <li>Mobile + PC scalability required simplified interaction models</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="emoji-title">💡 <strong>Design Solution</strong></div>
+
+        <h3>1. Forge AI Companion System</h3>
+        <ul>
+            <li>Constraint-based AI guide, not a freeform generator</li>
+            <li>Provides limited, contextual suggestions (2–3 options max)</li>
+            <li>Shifts behavior based on user confidence level</li>
+        </ul>
+
+        <h3>2. Playable-First Creation Loop</h3>
+        <p>
+            Reframed game creation as gameplay:<br>
+            <code>Idea → AI Interpretation → Minimal Playable World → Iterate → Expand</code>
+        </p>
+        <p><strong>Key insight:</strong> Users needed a playable result within the first interaction cycle to stay engaged.</p>
+
+        <h3>3. Progressive Disclosure System</h3>
+        <ul>
+            <li>Core mechanics introduced gradually</li>
+            <li>Advanced systems unlocked only after interaction signals</li>
+            <li>Prevented early-stage overwhelm</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="emoji-title">🔁 <strong>Iteration Insight</strong></div>
+        <p>
+            Initial prototype revealed users stalled at system configuration stage.<br>
+            <strong>Solution:</strong> Removed upfront complexity and introduced early playable simulation layer, significantly improving engagement flow.
+        </p>
+    </div>
+
+    <div class="section">
+        <div class="emoji-title">🎯 <strong>Outcome (Conceptual Validation)</strong></div>
+        <ul>
+            <li>Reduced cognitive overload in system design stage</li>
+            <li>Increased early engagement through playable feedback loop</li>
+            <li>Improved clarity of AI guidance through constraint-based design</li>
+            <li>Strengthened perceived “game-like” nature of creation process</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="emoji-title">🧩 <strong>Key UX Contributions</strong></div>
+        <ul>
+            <li>AI interaction design (Forge companion system)</li>
+            <li>Engagement loop architecture</li>
+            <li>Game-like UX flow design</li>
+            <li>Progressive system disclosure model</li>
+            <li>Playable-first UX strategy</li>
+        </ul>
+    </div>
+
+</div>
+
+<footer>
+    © 2026 — UX / Game Systems Design Portfolio
+</footer>
+
+</body>
+</html>
